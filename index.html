@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="personal cv" content="personal cv of deividas vavilovas">
+    <title>Deividas' CV</title>
+    <link href="./style.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 id="the-top">Deividas Vavilovas' Web CV</h1>
+            <p>In this web page you will find my job history, experience and other personal information.</p>
+            <hr>
+            <nav id="nav" role="navigation"> <!--Navigation List-->
+                <h3>Contents</h3>
+                    <ul>
+                        <li class="links"><a href="#profile">Profile</a></li>
+                        <li class="links"><a href="#bio">Biography</a></li>
+                        <li class="links"><a href="#skills">Skills</a></li>
+                        <li class="links"><a href="#education">Education</a></li>
+                        <li class="links"><a href="#experience">Experience</a></li>
+                        <li class="links"><a href="#contact">Contact</a></li>
+                    </ul>
+            </nav>
+            <hr>
+        </div>
+    </header>
+    <main class="container" role="main">
+        <section id="profile" role="region" aria-labelledby="profile"> <!--Profile-->
+            <h2>A profile on me</h2>
+            <figure>
+                <img id="profile-pic" src="./profile_picture.jpg" alt="Deividas sat on a medieval toilet">
+                <figcaption>I imagine this is how our forefathers went to the toilet.</figcaption>
+            </figure>
+        </section>
+        <section id="bio" role="region" aria-label="biography"> <!--Biography-->
+            <h2>Biography</h2>
+            <p>Born in Lithuania, moved to England. Attempting to work in tech. I have a knack for throwing myself into the deep end and figuring out how to float.</p>
+            <p>I enjoy photography. I love gaming, music and movies. <a href="https://www.instagram.com/deividovas/">Here's a link to my Instagram</a> for some hobby work I've done, as well as posts directed to no one but myself.</p>
+        </section>
+        <section id="skills" role="region" aria-labelledby="skills"> <!--Skills-->
+            <h2>Skills</h2>
+            <p>Strengths I have developed.</p>
+            <ul>
+                <li>Leadership</li>
+                <li>Teamwork</li>
+                <li>Perseverance</li>
+                <li>Time-keeping</li>
+                <li>Initiative</li>
+                <li>Computer Skills</li>
+                <li>Adaptation</li>
+            </ul>
+            <p>More to come</p>
+        </section>
+        <section id="education" role="region" aria-labelledby="education"> <!--Education-->
+            <h2>Education</h2>
+            <dl class="described-list">
+                <dt>London Metropolitan University</li>
+                <dd>I studied Games Animation, Modelling & Effects, graduating with a 2:1. Never worked in the industry because nobody was hiring Juniors post-COVID.</p>
+                <dt>Robert Clack School of Science</li>
+                <dd>I graduated Sixth Form studying Art, ICT and Graphic Design. ICT was my best subject, but I enjoyed all 3 and achieved high grades in all.</p>
+            </dl>
+        </section>
+        <section id="experience" role="region" aria-labelledby="experience"> <!--Work experience-->
+            <h2>Work Experience</h2>
+            <dl class="described-list">
+                <dt><a href="https://www.stanstedairport.com/">Stansted Airport</a></li>
+                <dd>I am working as Terminal Security for 2 years now. Learned a lot about customer skills and confidence.</p>
+                <dt>London Carbon Repairs</li>
+                <dd>Head of the company. Handled supplies, customer relations and contracts. Developed numerous skills such as time management, networking, business management etc.</p>
+            </dl>
+        </section>
+        <section id="contact" role="region" aria-labelledby="contact"> <!-- Contact info-->
+            <h2>Contact Info</h2>
+            <ul>
+                <li>Name: Deividas Vavilovas</li>
+                <li>Phone number: 07449099409</li>
+                <li>Email address: <a href="mailto:deiviux90@gmail.com">deiviux90@gmail.com</a></li>
+            </ul>
+            <form id="contact-form" action="mailto:deiviux90@gmail.com" method="post" enctype="text/plain" role="form" aria-label="contact form"> <!-- contact form -->
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+                <button type="submit" id="snd-msg">Send Message</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="content">
+            <p>2026 &copy Deividas Vavilovas</p>
+            <a href="#the-top">back to the top</a>
+        </div>
+    </footer>
+</body>
+</html>
+
+<!-- create web page using
+    semantic HTML
+    ARIA roles
+    accessible forms
+ based on WCAG principles -->
+
+ <!-- GUIDELINES -->
+  <!-- Semantic structure: use meaningful HTML tags -->
+  <!-- ARIA roles: use ARIA roles thoughtfully for improved context and navigation -->
+  <!-- Images: ensure all images have alt attributes -->
+  <!-- Accessible forms: design a basic form with clear labels, ARIA attributes, and proper keyboard accessibility -->
+
+<!-- Use LIGHTHOUSE for accessibility score -->
+<!-- Run page with Live Server extension -->
